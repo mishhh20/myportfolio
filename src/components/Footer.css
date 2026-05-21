@@ -1,0 +1,18 @@
+/* Footer.css */
+
+.footer {
+  text-align: center;
+  padding: 2rem;
+  border-top: 1px solid var(--glass-border);
+  margin-top: 2rem;
+  color: var(--text-secondary);
+  font-family: var(--font-secondary);
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+}
+
+.footer-credit {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
